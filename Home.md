@@ -1,0 +1,1 @@
+Notes for working with this repo
